@@ -1,0 +1,45 @@
+{
+  "compras": [
+    {
+      "producto": "Camisa",
+      "precioUnitario": 25000,
+      "cantidad": 10,
+      "subtotal": 250000,
+      "porcentajeDescuento": 15,
+      "valorDescuento": 37500,
+      "total": 212500,
+      "id": "GcVSe2rzkBs"
+    },
+    {
+      "producto": "pantalones",
+      "precioUnitario": 40000,
+      "cantidad": 20,
+      "subtotal": 800000,
+      "porcentajeDescuento": 15,
+      "valorDescuento": 120000,
+      "total": 680000,
+      "id": "QgrZdK6_cBw"
+    },
+    {
+      "producto": "pantaloneta",
+      "precioUnitario": 15000,
+      "cantidad": 35,
+      "subtotal": 525000,
+      "porcentajeDescuento": 20,
+      "valorDescuento": 105000,
+      "total": 420000,
+      "id": "0erxbHWFzBE"
+    },
+    {
+      "producto": "sudadera",
+      "precioUnitario": 15000,
+      "cantidad": 15,
+      "subtotal": 225000,
+      "porcentajeDescuento": 15,
+      "valorDescuento": 33750,
+      "total": 191250,
+      "id": "eqVkq3z757M"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
